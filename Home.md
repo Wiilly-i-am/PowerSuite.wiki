@@ -8,6 +8,8 @@
 
 - [How2Flash](https://github.com/Wiilly-i-am/PowerSuite/wiki/How2Flash)
 
+- [How2Boot](https://github.com/Wiilly-i-am/PowerSuite/wiki/How2Boot)
+
 > [!CAUTION]
 > I am not responsable for any Harm, Broken installations, Thermonuclear war or or you getting fired because the alarm app failed. Please
 do some research if you have any concerns about features included in this script before using it! YOU are choosing to make these modifications, and if
