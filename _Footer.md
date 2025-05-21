@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Wiilly-i-am/PowerSuite/refs/heads/main/PowerSuiteWiki.png)
+_**PowerSuite, EST 2025: _WillyNull**_
